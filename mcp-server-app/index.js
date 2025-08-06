@@ -1,4 +1,4 @@
-const { MCPServer } = require('@hubspot/mcp-server');
+const MCPServer = require('@hubspot/mcp-server');
 const http = require('http');
 
 const PORT = process.env.PORT || 8080;

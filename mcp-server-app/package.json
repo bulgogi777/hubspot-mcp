@@ -7,7 +7,7 @@
     "start": "node index.js"
   },
   "dependencies": {
-    "@hubspot/mcp-server": "^1.0.0"
+    "@hubspot/mcp-server": "latest"
   },
   "keywords": [],
   "author": "",
