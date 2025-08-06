@@ -17,5 +17,7 @@ COPY . .
 # Expose the port the app runs on
 EXPOSE 8080
 
-# Define the command to run the application
+# Define the command to run the application using npx
+# The PRIVATE_APP_ACCESS_TOKEN is crucial for the server to function.
+# You will need to pass this as an environment variable when running the container.
 CMD ["npm", "start"]

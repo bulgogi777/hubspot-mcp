@@ -2,9 +2,8 @@
   "name": "hubspot-mcp-server-app",
   "version": "1.0.0",
   "description": "A Node.js application acting as an MCP server.",
-  "main": "index.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "npx @hubspot/mcp-server"
   },
   "dependencies": {
     "@hubspot/mcp-server": "latest"
